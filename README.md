@@ -1,4 +1,4 @@
-# AI Security Testing Framework
+Security Testing Framework for AI
 
 A modular framework for assessing the **security, robustness, privacy, fairness, reliability, and operational behaviour of machine-learning (ML) and large-language-model (LLM) systems**.
 
